@@ -2,7 +2,8 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: The University of Hong Kong • <a
+href="www.stanford.edu">Stanford University</a> / Queen's College / Methodist School 
 
 profile:
   align: right
