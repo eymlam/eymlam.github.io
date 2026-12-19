@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href="https://www.hku.hk/">The University of Hong Kong</a> • <a href="https://www.stanford.edu">Stanford University</a> 
+subtitle: '<a href="https://www.hku.hk/">The University of Hong Kong</a> • <a href="https://www.stanford.edu">Stanford University</a>'
 
 profile:
   align: right
@@ -11,7 +11,7 @@ profile:
   more_info: >
     <p>601 Chow Yei Ching building</p>
     <p>ECE Department</p>
-	<p>The University of Hong Kong</p>
+    <p>The University of Hong Kong</p>
     <p>Pokfulam, Hong Kong</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
@@ -42,6 +42,7 @@ to biomedical and environmental applications.
 He is a recipient of the IBM Faculty Award, IS&T Fellowship Award, and
 HKU Outstanding Researcher Award. In addition, he is a Fellow of IEEE,
 Optica, SPIE, IOP, and HKIE. He was also a Founding Member of the
+[Hong Kong Young Academy of Sciences](https://yashk.org.hk).
 
 <style>
   .post-title .font-weight-bold,
