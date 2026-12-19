@@ -42,7 +42,6 @@ to biomedical and environmental applications.
 He is a recipient of the IBM Faculty Award, IS&T Fellowship Award, and
 HKU Outstanding Researcher Award. In addition, he is a Fellow of IEEE,
 Optica, SPIE, IOP, and HKIE. He was also a Founding Member of the
-[Hong Kong Young Academy of Sciences](https://yashk.org.hk).
 
 <style>
   .post-title .font-weight-bold,
