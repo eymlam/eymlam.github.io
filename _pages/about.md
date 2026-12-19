@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: The University of Hong Kong • <a href="www.stanford.edu">Stanford University</a> / Queen's College / Methodist School 
+subtitle: <a href="https://www.hku.hk/">The University of Hong Kong</a> • <a href="https://www.stanford.edu">Stanford University</a> 
 
 profile:
   align: right
@@ -10,7 +10,8 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>601 Chow Yei Ching building</p>
-    <p>ECE Department, The University of Hong Kong</p>
+    <p>ECE Department</p>
+	<p>The University of Hong Kong</p>
     <p>Pokfulam, Hong Kong</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
@@ -27,11 +28,21 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+Edmund Lam received the B.S., M.S., and Ph.D. degrees in electrical
+engineering from Stanford University. He is now a Professor in
+Electrical and Computer Engineering and Associate Dean of Graduate
+School at The University of Hong Kong. Previously, he was Director of
+the Computer Engineering program, Associate Head of Department
+overseeing research and innovation, and Associate Dean of Engineering
+in charge of teaching and learning. With regard to research, he
+directs the Imaging Systems Laboratory, with a broad coverage around
+the theme of computational optics and imaging, from algorithms design
+to biomedical and environmental applications. 
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
-
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+He is a recipient of the IBM Faculty Award, IS&T Fellowship Award, and
+HKU Outstanding Researcher Award. In addition, he is a Fellow of IEEE,
+Optica, SPIE, IOP, and HKIE. He was also a Founding Member of the
+[Hong Kong Young Academy of Sciences](https://yashk.org.hk).
 
 <style>
   .post-title .font-weight-bold,
