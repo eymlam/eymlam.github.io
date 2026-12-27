@@ -7,7 +7,7 @@ subtitle: '<a href="https://www.hku.hk/">The University of Hong Kong</a> • <a 
 profile:
   align: right
   image: elam.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: true # crops the image to make it circular
   more_info: >
     <p>601 Chow Yei Ching building</p>
     <p>ECE Department</p>
