@@ -20,18 +20,18 @@ social: true # includes social icons at the bottom of the page
 announcements:
   enabled: true # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  limit: 1 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
+  enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Edmund Lam received the B.S., M.S., and Ph.D. degrees in electrical
-engineering from Stanford University. He is now a Professor in
-Electrical and Computer Engineering and Associate Dean of Graduate
-School at The University of Hong Kong. Previously, he was Director of
+Edmund Lam received the B.S., M.S., and Ph.D. degrees in [electrical
+engineering from Stanford University](https://ee.stanford.edu). He is now a [Professor in
+Electrical and Computer Engineering](https://ece.hku.hk/people/elam/) and [Associate Dean of Graduate
+School](https://gradsch.hku.hk/about_us/our_team) at The University of Hong Kong. Previously, he was Director of
 the Computer Engineering program, Associate Head of Department
 overseeing research and innovation, and Associate Dean of Engineering
 in charge of teaching and learning. With regard to research, he
