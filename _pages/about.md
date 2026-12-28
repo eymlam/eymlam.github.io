@@ -29,17 +29,23 @@ latest_posts:
 ---
 
 Edmund Lam received the B.S., M.S., and Ph.D. degrees in [electrical
-engineering from Stanford University](https://ee.stanford.edu). He is now a [Professor in
+engineering from Stanford University](https://ee.stanford.edu). 
+He was a senior engineer at [KLA](https://www.kla.com/) before
+joining The University of Hong Kong, where he is now a [Professor in
 Electrical and Computer Engineering](https://ece.hku.hk/people/elam/) and [Associate Dean of Graduate
-School](https://gradsch.hku.hk/about_us/our_team) at The University of Hong Kong. Previously, he was Director of
+School](https://gradsch.hku.hk/about_us/our_team). Previously, he was Director of
 the Computer Engineering program, Associate Head of Department
 overseeing research and innovation, and Associate Dean of Engineering
-in charge of teaching and learning. With regard to research, he
+in charge of teaching and learning. 
+
+With regard to research, he
 directs the Imaging Systems Laboratory, with a broad coverage around
 the theme of computational optics and imaging, from algorithms design
-to biomedical and environmental applications. 
+to biomedical and environmental applications. His group has developed
+various digital holographic microscopy systems, greatly expanding
+the data capture and analysis for multi-dimensional imaging.
 
-He is a recipient of the IBM Faculty Award, IS&T Fellowship Award, and
+He has received several international awards for his research contributions, including the IBM Faculty Award, IS&T Fellowship Award, and
 HKU Outstanding Researcher Award. In addition, he is a Fellow of IEEE,
 Optica, SPIE, IOP, and HKIE. He was also a Founding Member of the
 [Hong Kong Young Academy of Sciences](https://yashk.org.hk).
