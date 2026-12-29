@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /biography/
-title: biographies
+title: biography
 description: formatted for different occasions
 nav: true
 nav_order: 1
