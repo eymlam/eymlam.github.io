@@ -1,10 +1,10 @@
 ---
 layout: page
-permalink: /teaching/
-title: teaching
+permalink: /teachings/
+title: teachings
 description: Link to course materials
-nav: false
-nav_order: 4
+nav: true
+nav_order: 6
 calendar: false
 ---
 
