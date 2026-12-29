@@ -1,8 +1,8 @@
 ---
 layout: page
 permalink: /biography/
-title: various biographies
-description: Advancing Innovation in Imaging, AI, & Computational Tech
+title: biographies
+description: formatted for different occasions
 nav: true
 nav_order: 1
 ---
