@@ -18,3 +18,5 @@ nav_order: 2
 {% bibliography %}
 
 </div>
+
+Earlier publications can be found [here](https://web.ece.hku.hk/~elam/pub.html).
