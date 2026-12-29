@@ -1,7 +1,7 @@
 ---
 layout: page
-permalink: /teaching/
-title: teaching
+permalink: /teachings/
+title: teachings
 description: Link to course materials
 nav: true
 nav_order: 6
