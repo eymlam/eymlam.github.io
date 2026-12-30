@@ -2,6 +2,36 @@
 
 <div align="center">
 
+# Start of Edmund's README
+
+[https://eymlam.github.io/](https://eymlam.github.io/) created on 29 Dec 2026.
+
+The local copy is under Dropbox/web
+
+Do the following three steps for modification:
+
+- git add .
+- git commit -m "comment"
+- git push
+
+Then need to wait for a few minutes.
+
+The compile progress can be seen at [https://github.com/eymlam/eymlam.github.io/actions](https://github.com/eymlam/eymlam.github.io/actions)
+
+A good sample of using al-folio is [https://maruan.alshedivat.com/](https://maruan.alshedivat.com/)
+
+When I set up the website, I keep asking gemini about how to do certain modification and handle debugging
+
+Next thing to do: maybe a good CV, then projects.
+
+I can also add "awards" to individual publications.
+
+Can also reference the above site to see how I may improve the publications, and perhaps add patents.
+
+Maybe a more personal section as well?
+
+# End of Edmund's README
+
 [![Preview](readme_preview/al-folio-preview.png)](https://alshedivat.github.io/al-folio/)
 
 **A simple, clean, and responsive [Jekyll](https://jekyllrb.com/) starter for academic websites.**
