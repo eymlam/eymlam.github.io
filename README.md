@@ -82,6 +82,8 @@ Want to learn more about Jekyll? Check out [this tutorial](https://www.taniarasc
 <!--ts-->
 
 - [al-folio](#al-folio)
+- [Start of Edmund's README](#start-of-edmunds-readme)
+- [End of Edmund's README](#end-of-edmunds-readme)
   - [Getting started](#getting-started)
   - [Table Of Contents](#table-of-contents)
   - [Installing and Deploying](#installing-and-deploying)
